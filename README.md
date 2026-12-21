@@ -5,7 +5,6 @@
 Construo aplicações com IA de ponta a ponta: integração com LLMs, RAG com busca vetorial, agentes e a aplicação inteira em volta, do banco de dados ao deploy.
 Hoje tenho código no ar em três lugares: uma plataforma usada pelo Sebrae em múltiplos estados, um SaaS próprio e o servidor MCP que dá às minhas IAs acesso às minhas notas.
 
-![Localização](https://img.shields.io/badge/Natal,%20RN%20·%20Brasil-0A66C2?style=flat-square)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro%20Nunes-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrolucaasnunes/)
 [![AprovaOAB](https://img.shields.io/badge/AprovaOAB-em%20produção-16A34A?style=flat-square)](https://www.aprovaoab.app.br)
 
